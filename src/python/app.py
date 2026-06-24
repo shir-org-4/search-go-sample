@@ -1,0 +1,14 @@
+"""Minimal Python sample app for code scanning tests."""
+
+
+def greet(name: str) -> str:
+    return f"Hello, {name}!"
+
+
+def add(a: int, b: int) -> int:
+    return a + b
+
+
+if __name__ == "__main__":
+    print(greet("world"))
+    print("2 + 3 =", add(2, 3))
